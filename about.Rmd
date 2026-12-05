@@ -1,0 +1,17 @@
+---
+title: "Concepção Estatística"
+site: distill::distill_website
+listing:
+  posts:
+    - 2025-07-08-anlise-exploratria-de-dados
+    - 2025-07-08-visualizao-de-dados
+    - 2025-07-08-correlao-e-regresso
+    - 2025-07-08-estatstica-aplicada
+    - 2025-07-08-dados-angular
+    - 2025-07-08-aprendizado-de-mquina
+    - 2025-07-08-regresso-de-dados-direcionais
+---
+
+# Concepção Estatística
+
+<span style="background-color: yellow; padding: 4px 6px; font-weight:bold;"><p style='text-align:justify;'>Em construção: Apenas gráficos ilustrativos com base em dados simulados. Em breve análise estatísticas nas linguagens de programação R e Python...</p></span>

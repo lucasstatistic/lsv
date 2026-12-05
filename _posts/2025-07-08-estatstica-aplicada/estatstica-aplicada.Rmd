@@ -1,0 +1,68 @@
+---
+title: "Estatística Aplicada"
+description: |
+  ...
+#author:
+#  - name: Unknown
+date: 2025-07-08
+output:
+  distill::distill_article:
+    self_contained: false
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<details>
+<summary style="cursor: pointer; font-size: 16px; color: darkblue;">
+Clique aqui para mostrar ou ocultar o código e gráfico
+</summary>
+```{r}
+library(ggplot2)
+library(dplyr)
+
+set.seed(123)
+n <- 200
+x <- runif(n, 0, 10)
+
+# Intercepto ajustado para centro em x = 5
+intercepto <- -1.5 * 5  
+coeficiente <- 1.5
+
+p <- 1 / (1 + exp(-(intercepto + coeficiente * x)))
+y <- rbinom(n, size = 1, prob = p)
+dados <- data.frame(x = x, y = factor(y))
+
+modelo <- glm(y ~ x, data = dados, family = binomial)
+
+novos_x <- data.frame(x = seq(min(x), max(x), length.out = 200))
+pred <- predict(modelo, novos_x, type = "link", se.fit = TRUE)
+
+novos_x <- novos_x %>%
+  mutate(
+    fit = plogis(pred$fit),
+    lower = plogis(pred$fit - 1.96 * pred$se.fit),
+    upper = plogis(pred$fit + 1.96 * pred$se.fit)
+  )
+
+ggplot(dados, aes(x = x, y = as.numeric(as.character(y)))) +
+  geom_jitter(height = 0.04, width = 0, alpha = 0.4, color = "#377eb8", size = 1.5) +
+  geom_line(data = novos_x, aes(x = x, y = fit), color = "#e41a1c", linewidth = 1.5) +
+  geom_ribbon(data = novos_x, aes(x = x, ymin = lower, ymax = upper), fill = "#e41a1c", alpha = 0.2) +
+  theme_minimal(base_size = 16) +
+  labs(
+    title = "Regressão Logística",
+    subtitle = "Intercepto ajustado para centralizar a curva logística",
+    x = "Variável Explicativa (x)",
+    y = "Probabilidade de Sucesso (y = 1)",
+    caption = "Fonte: Dados simulados em R"
+  ) +
+  theme(
+    plot.title = element_text(face = "bold"),
+    plot.subtitle = element_text(face = "italic"),
+    panel.grid.minor = element_blank()
+  )
+```
+<details>

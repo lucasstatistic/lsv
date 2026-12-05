@@ -1,0 +1,58 @@
+---
+title: "Dados Angular"
+description: |
+  ...
+#author:
+#  - name: Unknown
+date: 2025-07-08
+output:
+  distill::distill_article:
+    self_contained: false
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<details>
+<summary style="cursor: pointer; font-size: 16px; color: darkblue;">
+Clique aqui para mostrar ou ocultar o código e gráfico
+</summary>
+```{r}
+library(ggplot2)
+library(circular)
+library(dplyr)
+
+# Gerar dados simulados de direção do vento (em graus)
+set.seed(123)
+n <- 200
+angles <- rvonmises(n, mu = circular(pi/3), kappa = 2)  # Distribuição von Mises
+angles_deg <- as.numeric(angles) * 180 / pi             # Converter para graus
+
+dados <- data.frame(angles_deg = angles_deg)
+
+# Criar Rose Diagram
+ggplot(dados, aes(x = angles_deg)) +
+  geom_histogram(
+    bins = 24,
+    fill = "#1f78b4",
+    color = "white",
+    alpha = 0.8
+  ) +
+  coord_polar(start = -pi/2, direction = 1) +
+  theme_minimal(base_size = 16) +
+  labs(
+    title = "Diagrama de Rosa: Distribuição Angular",
+    subtitle = "Exemplo com dados simulados (distribuição von Mises)",
+    x = "",
+    y = "",
+    caption = "Fonte: Simulação de dados angulares em R"
+  ) +
+  theme(
+    axis.text.y = element_blank(),
+    axis.ticks = element_blank()
+  )
+
+```
+<details>

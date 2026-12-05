@@ -1,0 +1,77 @@
+---
+title: "Visualização de Dados"
+description: |
+  ...
+#author:
+#  - name: Unknown
+date: 2025-07-08
+output:
+  distill::distill_article:
+    self_contained: false
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<details>
+<summary style="cursor: pointer; font-size: 16px; color: darkblue;">
+Clique aqui para mostrar ou ocultar o código e gráfico
+</summary>
+```{r}
+library(ggplot2)
+library(dplyr)
+library(patchwork) # para combinar gráficos
+
+set.seed(42)
+
+# Simular dados
+n <- 150
+x <- rnorm(n, mean = 50, sd = 10)
+y <- 10 + 2 * x + rnorm(n, sd = 15)
+dados <- data.frame(x = x, y = y)
+
+# Ajustar modelo linear
+modelo <- lm(y ~ x, data = dados)
+residuos <- resid(modelo)
+
+# Gráfico 1: Dispersão + linha de regressão
+p1 <- ggplot(dados, aes(x = x, y = y)) +
+  geom_point(alpha = 0.6, color = "steelblue") +
+  geom_smooth(method = "lm", se = TRUE, color = "firebrick") +
+  labs(title = "Relação Linear entre X e Y",
+       x = "Variável X",
+       y = "Variável Y") +
+  theme_minimal(base_size = 10)
+
+# Gráfico 2: Resíduos vs Ajustados
+dados$residuo <- residuos
+dados$ajustado <- fitted(modelo)
+
+p2 <- ggplot(dados, aes(x = ajustado, y = residuo)) +
+  geom_point(alpha = 0.6, color = "darkgreen") +
+  geom_hline(yintercept = 0, linetype = "dashed") +
+  labs(title = "Resíduos vs Valores Ajustados",
+       x = "Valores Ajustados",
+       y = "Resíduos") +
+  theme_minimal(base_size = 10)
+
+# Gráfico 3: Histograma dos resíduos
+p3 <- ggplot(dados, aes(x = residuo)) +
+  geom_histogram(aes(y = ..density..), fill = "purple", bins = 20, alpha = 0.7, color = "white") +
+  geom_density(color = "darkred", size = 1) +
+  labs(title = "Distribuição dos Resíduos com Curva de Densidade",
+       x = "Resíduo",
+       y = "Densidade") +
+  theme_minimal(base_size = 10)
+
+# Combinar gráficos lado a lado + abaixo
+(p1 | p2) / p3 + 
+  plot_annotation(
+    title = "Diagnóstico da Regressão Linear",
+    subtitle = "Combinando múltiplos gráficos para insights completos",
+    caption = "Simulação em R com ggplot2 e patchwork"
+  )
+```
+<details>

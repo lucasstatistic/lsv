@@ -1,0 +1,50 @@
+---
+title: "Análise Exploratória de Dados"
+description: |
+  Conceitos e Métodos em Análise Exploratória de Dados 
+  
+  <mark>Em construção...</mark>
+  
+site: distill::distill_website
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+# Learn more about creating websites with Distill at:
+# https://rstudio.github.io/distill/website.html
+
+```
+
+```{r panelset, echo=FALSE}
+#############################
+xaringanExtra::use_panelset()
+```
+
+## Índice
+
+::: {.l-page}
+::: l-screen
+::::: {.panelset}
+
+::: {.panel}
+## Análise de Dados de Uma Variável {.panel-name}
+
+
+:::
+
+::: {.panel}
+## Análise de Dados de Duas Variável {.panel-name}
+
+:::
+
+::: {.panel}
+## Análise de Dados de Várias variáveis {.panel-name}
+
+:::
+
+
+:::::
+:::
+::: 
+
+---

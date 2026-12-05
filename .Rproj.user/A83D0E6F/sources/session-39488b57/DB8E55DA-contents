@@ -1,0 +1,231 @@
+---
+title: "Lucas Santos Vieira"
+description: |
+  Estatístico | Mestre em Matemática (concentração em Estatística) | Doutorando em Estatística e Ciência de Dados
+  Salvador, Bahia, Brasil | lucasestatistica@hotmail.com | (71) 9 9931-2352
+site: distill::distill_website
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  message = FALSE,
+  warning = FALSE
+)
+```
+
+<style>
+body {
+  color: #263238;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+p {
+  text-align: justify;
+}
+
+h1, h2, h3 {
+  color: #205653;
+}
+
+h2 {
+  margin-top: 2.1rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid #d8e3df;
+}
+
+a {
+  color: #205653;
+}
+
+a:hover {
+  color: #153e3c;
+}
+
+.cv-contact {
+  margin-top: -0.5rem;
+  color: #52615e;
+  font-size: 0.96rem;
+}
+
+.cv-intro {
+  padding: 0.9rem 1.1rem;
+  background: #f3f7f5;
+  border-left: 4px solid #205653;
+  border-radius: 3px;
+}
+
+.cv-entry {
+  margin-bottom: 1.15rem;
+}
+
+.cv-entry p {
+  margin: 0.2rem 0;
+}
+
+.cv-meta {
+  color: #64736f;
+  font-size: 0.94rem;
+}
+
+.cv-publication {
+  margin-bottom: 1.15rem;
+}
+
+.cv-publication p {
+  margin: 0;
+}
+
+.cv-last-updated {
+  margin-top: 2rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #d8e3df;
+  color: #71807c;
+  font-size: 0.82rem;
+  text-align: right;
+}
+</style>
+
+<p class="cv-contact">
+  Salvador, Bahia, Brasil ·
+  <a href="mailto:lucasestatistica@hotmail.com">lucasestatistica@hotmail.com</a> ·
+  <a href="tel:+5571999312352">(71) 9 9931-2352</a>
+</p>
+
+## Perfil profissional
+
+<div class="cv-intro">
+<p>Estatístico, mestre em Matemática, com área de concentração em Estatística, e doutorando em Estatística e Ciência de Dados pela Universidade Federal da Bahia (UFBA). Possui formação em métodos estatísticos, modelagem e análise de dados, com interesse em inferência estatística, modelos de regressão, estatística computacional e aprendizado de máquina.</p>
+
+<p>Reúne experiência acadêmica em monitoria e apoio a projetos de pesquisa, além de experiência profissional nas áreas de qualidade, indicadores e atividades administrativas. Tem familiaridade com as linguagens R e Python e com ferramentas de análise, organização e apresentação de dados. Busca desenvolver soluções analíticas fundamentadas em métodos estatísticos, com atenção à consistência dos resultados e à comunicação clara das evidências.</p>
+</div>
+
+## Formação acadêmica
+
+<div class="cv-entry">
+
+**Doutorado em Estatística e Ciência de Dados — em andamento**  
+<a href="https://est.ufba.br/pt-br/pos-graduacao">Departamento de Estatística, Instituto de Matemática e Estatística, Universidade Federal da Bahia (DEST/IME/UFBA)</a>  
+<span class="cv-meta">Salvador, Bahia · 2026–atual</span>
+
+</div>
+
+<div class="cv-entry">
+
+**Mestrado em Matemática — área de concentração em Estatística**  
+<a href="https://est.ufba.br/pt-br/pos-graduacao">Departamento de Estatística, Instituto de Matemática e Estatística, Universidade Federal da Bahia (DEST/IME/UFBA)</a>  
+<span class="cv-meta">Salvador, Bahia · 2024</span>  
+Dissertação: [Modelo de Regressão Simplex Multivariado (Inferência, Diagnóstico e Aplicações)](https://repositorio.ufba.br/handle/ri/42465).
+
+</div>
+
+<div class="cv-entry">
+
+**Bacharelado em Estatística**  
+<a href="https://www.sigaa.ufs.br/sigaa/public/departamento/portal.jsf?id=200">Departamento de Estatística e Ciências Atuariais, Universidade Federal de Sergipe (DECAT/UFS)</a>  
+<span class="cv-meta">São Cristóvão, Sergipe · 2017</span>  
+Trabalho de conclusão: *Previsão de Arrecadação de ICMS e IPVA para Sergipe*.
+
+</div>
+
+## Áreas de interesse
+
+Probabilidade e Estatística; inferência estatística; modelos de regressão; modelagem estatística; estatística computacional; aprendizado de máquina; métodos de otimização; análise de dados; programação estatística em [R](https://www.r-project.org/) e [Python](https://www.python.org/); visualização de dados e desenvolvimento de [dashboards](https://pkgs.rstudio.com/flexdashboard/index.html).
+
+## Competências e ferramentas
+
+- **Métodos estatísticos:** análise exploratória de dados, inferência estatística, modelos de regressão, modelagem de taxas e proporções, controle estatístico de processos e métodos de otimização.
+- **Computação e análise de dados:** utilização de R e Python em rotinas de análise, manipulação e tratamento de dados.
+- **Visualização e comunicação:** elaboração de gráficos, relatórios, apresentações e dashboards para síntese e comunicação de resultados.
+- **Ferramentas de escritório:** Microsoft Excel, Word e PowerPoint.
+- **Competências profissionais:** análise crítica, organização de informações, acompanhamento de indicadores, atenção à qualidade dos dados e comunicação de resultados.
+
+## Artigos científicos
+
+<div class="cv-publication">
+<p><a href="https://doi.org/10.1016/j.envint.2026.110621"><strong>Heatwave exposure and infant and young child feeding practices in Brazil: A nationwide study of 1.1 million children</strong></a>. <strong>Environment International</strong>, Article 110621, 2026. <a href="https://doi.org/10.1016/j.envint.2026.110621">https://doi.org/10.1016/j.envint.2026.110621</a>. Rita de Cássia Ribeiro-Silva, Taísa Rodrigues Cortes, <strong>Lucas Santos Vieira</strong>, Maxine Pepper, Otavio T. Ranzani, Danielson Jorge Delgado Neves, Ismael Henrique Silveira, Priscila Ribas de Farias Costa, Enny S Paixão &amp; Maurício L Barreto.</p>
+</div>
+
+<div class="cv-publication">
+<p><a href="https://doi.org/10.1093/ije/dyag205"><strong>Ambient temperature and exclusive breastfeeding: a nationwide cohort study in Brazil</strong></a>. <strong>International Journal of Epidemiology</strong>, 55(5), dyag205, 2026. <a href="https://doi.org/10.1093/ije/dyag205">https://doi.org/10.1093/ije/dyag205</a>. Rita de Cássia Ribeiro-Silva, Taísa Rodrigues Cortes, Laís Silva Sacramento, Lais Helena Leandro Ribeiro, Otavio T Ranzani, Paulo Cerqueira Junior, Danielson Delgado, Ismael H Silveira, <strong>Lucas S. Vieira</strong>, Enny S Paixão, Priscila Ribas de Farias Costa &amp; Maurício L Barreto.</p>
+</div>
+
+<div class="cv-publication">
+<p><a href="https://revistas.unal.edu.co/index.php/estad/article/view/118380"><strong>Bivariate Simplex Distribution</strong></a>. <strong>Revista Colombiana de Estadística</strong>, 49(1), 131–159, 2026. <a href="https://doi.org/10.15446/rce.v49n1.118380">https://doi.org/10.15446/rce.v49n1.118380</a>. Emerson Amaral, <strong>Lucas S. Vieira</strong>, Lizandra C. Fabio, Vanessa Barros &amp; Jalmar M. F. Carrasco.</p>
+</div>
+
+<div class="cv-publication">
+<p><a href="https://www.tandfonline.com/doi/citedby/10.1080/03610926.2025.2553731"><strong>Bivariate simplex regression model for rates and proportions data</strong></a>. <strong>Communications in Statistics — Theory and Methods</strong>, 55(8), 2565–2581, 2026. <a href="https://doi.org/10.1080/03610926.2025.2553731">https://doi.org/10.1080/03610926.2025.2553731</a>. <strong>Lucas S. Vieira</strong>, Emerson Amaral, Lizandra C. Fabio, Vanessa Barros &amp; Jalmar M. F. Carrasco.</p>
+</div>
+
+## Experiência acadêmica e em pesquisa
+
+<div class="cv-entry">
+
+**Monitor — Estatística Computacional**  
+Universidade Federal da Bahia (UFBA)  
+<span class="cv-meta">Salvador, Bahia · 2023</span>
+
+</div>
+
+<div class="cv-entry">
+
+**Monitor — Introdução à Estatística**  
+Universidade Federal de Sergipe (UFS)  
+<span class="cv-meta">São Cristóvão, Sergipe · 2016–2017</span>
+
+</div>
+
+<div class="cv-entry">
+
+**Assistente de pesquisa — Previsão de Arrecadação do ICMS e IPVA para Sergipe**  
+Projeto de pesquisa com apoio da Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC), Universidade Federal de Sergipe (UFS)  
+<span class="cv-meta">São Cristóvão, Sergipe · 2016–2017</span>
+
+</div>
+
+<div class="cv-entry">
+
+**Bolsista — Programa de Apoio do Desenvolvimento da Aprendizagem Profissional (PRODAP)**  
+Universidade Federal de Sergipe (UFS)  
+<span class="cv-meta">São Cristóvão, Sergipe · 2014–2015</span>
+
+</div>
+
+<div class="cv-entry">
+
+**Assistente de pesquisa — Iniciação Tecnológica**  
+Projeto “Teste de validação e funcionalidade de recursos de apoio à decisão e avaliação de qualidade do Sistema de Gestão da Produção Jornalística (SGPJ) — Módulo Matriz de Veracidade”, Universidade Federal de Sergipe (UFS)  
+<span class="cv-meta">São Cristóvão, Sergipe · 2013–2014</span>
+
+</div>
+
+## Experiência profissional
+
+<div class="cv-entry">
+
+**Analista de Qualidade — Operador de Qualidade**  
+R2 Telecomunicações Ltda.  
+<span class="cv-meta">Aracaju, Sergipe · 2019–2020</span>
+
+</div>
+
+<div class="cv-entry">
+
+**Assistente Administrativo PL — área de Estatística**  
+Sociedade de Educação Tiradentes Ltda.  
+<span class="cv-meta">Aracaju, Sergipe · 2017–2018</span>
+
+</div>
+
+<p>As atividades profissionais envolveram elaboração e acompanhamento de indicadores estratégicos, de satisfação e de qualidade; registro, organização, análise e controle de dados; preparação de relatórios e apresentações para reuniões; e suporte a rotinas administrativas e de monitoramento de resultados.</p>
+
+```{r atualizacao, results='asis'}
+cat(
+  '<p class="cv-last-updated">Última atualização: ',
+  format(Sys.Date(), "%d/%m/%Y"),
+  '.</p>',
+  sep = ""
+)
+```

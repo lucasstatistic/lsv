@@ -1,0 +1,49 @@
+---
+title: "Estatística e Ciência de Dados"
+description: |
+  Conceitos e Métodos em Ciência de Dados
+  
+  <mark>Em construção...</mark> 
+  
+site: distill::distill_website
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+# Learn more about creating websites with Distill at:
+# https://rstudio.github.io/distill/website.html
+
+```
+
+```{r panelset, echo=FALSE}
+#############################
+xaringanExtra::use_panelset()
+```
+
+## Índice
+
+::: {.l-page}
+::: l-screen
+::::: {.panelset}
+
+
+::: {.panel}
+## Aprendizado Supervisionado {.panel-name}
+
+:::
+
+::: {.panel}
+## Aprendizado Não Supervisionado {.panel-name}
+
+:::
+
+::: {.panel}
+## Tópicos Adicionais em Ciência de dados {.panel-name}
+
+:::
+
+:::::
+:::
+::: 
+
+---

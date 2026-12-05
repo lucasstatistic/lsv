@@ -1,0 +1,60 @@
+---
+title: "Correlação e Regressão"
+description: |
+  ...
+#author:
+#  - name: Unknown
+date: 2025-07-08
+output:
+  distill::distill_article:
+    self_contained: false
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<details>
+<summary style="cursor: pointer; font-size: 16px; color: darkblue;">
+Clique aqui para mostrar ou ocultar o código e gráfico
+</summary>
+```{r}
+library(ggplot2)
+library(dplyr)
+
+# Dados simulados
+set.seed(42)
+n <- 100
+x <- runif(n, 0, 10)
+y <- 2 * x + rnorm(n, 0, 3)
+
+dados <- data.frame(x = x, y = y)
+
+# Calcular correlação
+cor_val <- cor(dados$x, dados$y)
+
+# Gráfico aprimorado
+ggplot(dados, aes(x = x, y = y)) +
+  geom_point(alpha = 0.7, color = "#1f77b4") +
+  geom_smooth(method = "lm", se = TRUE, color = "#d62728", linewidth = 1) +
+  theme_minimal(base_size = 16) +
+  labs(
+    title = "Correlação, Regressão e Casualidade",
+    subtitle = paste0("Correlação de Pearson: r = ", round(cor_val, 2)),
+    x = "Variável X",
+    y = "Variável Y",
+    caption = "Fonte: Simulação ilustrativa"
+  ) +
+  annotate(
+    "label",
+    x = quantile(x, 0.05), y = quantile(y, 0.95),
+    label = "Atenção:\nCorrelação ≠ Casualidade",
+    size = 5,
+    fill = "#ffeda0",
+    color = "black",
+    hjust = 0
+  )
+
+```
+<details>

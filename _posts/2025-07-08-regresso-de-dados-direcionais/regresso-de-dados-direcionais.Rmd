@@ -1,0 +1,78 @@
+---
+title: "Regressão de Dados Direcionais"
+description: |
+  ...
+#author:
+#  - name: Unknown
+date: 2025-07-08
+output:
+  distill::distill_article:
+    self_contained: false
+---
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+<details>
+<summary style="cursor: pointer; font-size: 16px; color: darkblue;">
+Clique aqui para mostrar ou ocultar o código e gráfico
+</summary>
+```{r}
+library(circular)
+library(ggplot2)
+library(dplyr)
+
+set.seed(123)
+n <- 100
+x <- runif(n, 0, 10)
+kappa <- 3
+
+# Criar vetor vazio para y
+y <- numeric(n)
+
+# Simular cada y com média von Mises dependendo de x[i]
+for (i in 1:n) {
+  mu_i <- circular(pi/2 + (pi/5)*x[i])
+  y[i] <- as.numeric(rvonmises(1, mu = mu_i, kappa = kappa))
+}
+
+dados <- data.frame(
+  x = x,
+  y_rad = y,
+  y_deg = y * 180 / pi
+)
+
+# Ajuste regressão via componentes cos e sin
+dados$cos_y <- cos(dados$y_rad)
+dados$sin_y <- sin(dados$y_rad)
+
+mod_cos <- lm(cos_y ~ x, data = dados)
+mod_sin <- lm(sin_y ~ x, data = dados)
+
+x_seq <- seq(min(x), max(x), length.out = 100)
+pred_cos <- predict(mod_cos, newdata = data.frame(x = x_seq))
+pred_sin <- predict(mod_sin, newdata = data.frame(x = x_seq))
+
+pred_angle <- atan2(pred_sin, pred_cos)
+pred_angle <- ifelse(pred_angle < 0, pred_angle + 2 * pi, pred_angle)
+pred_angle_deg <- pred_angle * 180 / pi
+
+df_pred <- data.frame(x = x_seq, pred_angle_deg = pred_angle_deg)
+
+ggplot() +
+  geom_point(data = dados, aes(x = x, y = y_deg), color = "blue", alpha = 0.7) +
+  geom_line(data = df_pred, aes(x = x, y = pred_angle_deg), color = "red", size = 1.2) +
+  scale_y_continuous(limits = c(0, 360), breaks = seq(0, 360, 45)) +
+  labs(
+    title = "Regressão de Dados Direcionais",
+    subtitle = "Média angular estimada via\n regressão dos componentes coseno e seno",
+    x = "Variável explicativa (x)",
+    y = "Ângulo em graus (0° a 360°)",
+    caption = "Simulação e modelo simplificado em R"
+  ) +
+  theme_minimal(base_size = 16)
+
+```
+<details>
