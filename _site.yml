@@ -18,13 +18,13 @@ navbar:
     - text: "Estatística"
       menu:
         - text: "Análise Exploratória"
-          href: estatistica.html
+          href: docs/estatistica.html
 
         - text: "Ciência de Dados"
-          href: cd.html
+          href: docs/cd.html
 
         - text: "Computacional"
-          href: estcomp.html
+          href: docs/estcomp.html
 
     - icon: fab fa-github
       href: https://github.com/lucasstatistic/
